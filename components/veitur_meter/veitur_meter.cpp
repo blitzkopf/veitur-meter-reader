@@ -39,7 +39,7 @@ void VeiturMeter::loop() {
     }
 
     if (this->buffer_pos_ >= BUFFER_SIZE - 1) {
-      ESP_LOGW(TAG, "Discarding oversized line");
+      ESP_LOGW(TAG, "Discarding oversized line (%d)",this->buffer_pos_);
       this->reset_buffer_();
       continue;
     }
