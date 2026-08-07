@@ -94,7 +94,7 @@ class VeiturMeter : public Component, public uart::UARTDevice {
   void publish_readings_();
   void publish_sensor_(sensor::Sensor *target, float value);
 
-  static const int BUFFER_SIZE = 128;
+  static const int BUFFER_SIZE = 256;
   const char *delimiters_ = "()*:";
   char line_buffer_[BUFFER_SIZE];
   int buffer_pos_{0};
